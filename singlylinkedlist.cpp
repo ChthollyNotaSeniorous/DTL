@@ -1,29 +1,4 @@
-using item = int;
-
-class SLList		//"SLList" = singly linked list.
-{
-private:
-	struct Node
-	{
-		item data;
-		Node* next;
-		Node(int information, Node* p) :data(information), next(p) {}
-		Node() = delete;
-	};
-	Node* head;
-public:
-	SLList() :head(new Node(0,nullptr)) {}
-	SLList(const SLList& list) = delete;
-	~SLList();
-
-	Node* find(item x);
-	Node* find_successor(item x);
-	void del(item x);		//"del" = delete.
-	void ins(item x, Node* p);		//"ins" = insert. insert after the position pointed by p.
-	void add(item x);		//head insertion.
-
-	SLList& operator=(const SLList& list) = delete;
-};
+#include"linearstructure.hpp"
 
 SLList::~SLList()
 {
@@ -77,6 +52,9 @@ void SLList::del(item x)
 
 void SLList::ins(item x, Node* p)
 {
+	if (p == nullptr)
+		return;
+
 	Node* temp = new Node(x, p->next);
 	p->next = temp;
 	
