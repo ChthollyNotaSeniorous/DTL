@@ -18,7 +18,7 @@
     <ClCompile Include="doublylinkedlist.cpp">
       <Filter>源文件</Filter>
     </ClCompile>
-    <ClCompile Include="queue.cpp">
+    <ClCompile Include="linkedqueue.cpp">
       <Filter>源文件</Filter>
     </ClCompile>
     <ClCompile Include="rsort.cpp">
@@ -31,6 +31,9 @@
       <Filter>源文件</Filter>
     </ClCompile>
     <ClCompile Include="arraystack.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="arrayqueue.cpp">
       <Filter>源文件</Filter>
     </ClCompile>
   </ItemGroup>

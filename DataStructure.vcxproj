@@ -123,9 +123,10 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="arrayqueue.cpp" />
     <ClCompile Include="arraystack.cpp" />
     <ClCompile Include="doublylinkedlist.cpp" />
-    <ClCompile Include="queue.cpp" />
+    <ClCompile Include="linkedqueue.cpp" />
     <ClCompile Include="rsort.cpp" />
     <ClCompile Include="singlylinkedlist.cpp" />
     <ClCompile Include="linkedstack.cpp" />
